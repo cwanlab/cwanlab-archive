@@ -1,7 +1,7 @@
 # main links links
 main:
   - title: "Home"
-    url: https://cwanlab.github.io   
+    url: /
 
   - title: "Research"
     url: /publications/       
